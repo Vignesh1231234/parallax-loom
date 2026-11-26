@@ -1,0 +1,11 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Parallax Loom · Decision lab</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><div class="brand"><i class="mark" aria-hidden="true"></i> Parallax Loom</div><span class="mode">Decision lab</span></header>
+<main><aside><h2>Run library</h2><button id="new">＋ New decision</button><nav id="library" aria-label="Saved runs"></nav></aside>
+<section class="workspace"><div class="mast"><div class="threads" aria-hidden="true"></div><h1>Decision<br><em>workspace.</em></h1></div>
+<form id="compose"><label for="goal">Decision to explore</label><textarea id="goal" required maxlength="1800" placeholder="Should our library pilot a tool-lending program?" rows="2"></textarea>
+<label for="evidence">Evidence cards <small>One observation per line</small></label><textarea id="evidence" maxlength="5000" rows="3" placeholder="The library has space for 20 tools.&#10;Two volunteers can manage weekend loans."></textarea>
+<div class="actions"><button type="submit" class="primary">Start deliberation ↗</button><button type="button" id="example">Load example</button></div></form>
+<section id="detail" hidden><div class="kicker" id="status"></div><h2 id="title"></h2><p id="assumption"></p><p id="engine"></p><div id="cards"></div><div id="trail"></div><div id="comparison"></div>
+<form id="fork" hidden><label for="change">Fork with a changed assumption</label><input id="change" required maxlength="1000" placeholder="What if the budget were cut in half?"><div class="actions"><button class="primary">Run counterfactual ↗</button><button type="button" id="export">Export Markdown ↓</button></div></form></section>
+<p id="error" role="alert"></p></section></main></body></html>
