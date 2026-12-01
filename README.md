@@ -75,3 +75,60 @@ The HTTP service binds to loopback. The default model also runs on loopback. If 
 Run the offline integration test with **python -m unittest discover -s tests**. The fixture substitutes a deterministic model and uses a temporary database. The web interface is vanilla JavaScript and CSS under static/. Orchestration and the HTTP API live in loom.py.
 
 Released under the [MIT License](LICENSE).
+
+<!-- readme-detail:start -->
+## 🧩 Detailed project map
+
+<table>
+  <tr>
+    <td width="42%" align="center">
+      <img src="assets/readme-polish-banner.svg" alt="Animated parallax-loom project banner" width="100%">
+    </td>
+    <td width="58%" valign="middle">
+      <h3>parallax-loom</h3>
+      <p><b>GitHub repo:</b> <a href="https://github.com/Vignesh1231234/parallax-loom">Vignesh1231234/parallax-loom</a><br><b>Default branch:</b> <code>main</code></p>
+      <p>This section is generated from <b>real repository contents</b>; no fake screenshots, videos, tests, licenses, or commands are added.</p>
+    </td>
+  </tr>
+</table>
+
+### 🔎 What to inspect first
+
+**README files found**
+- `README.md`
+
+**Source / docs / asset directories found**
+- `tests`
+- `assets`
+
+**Build / project manifests found**
+- _None found in this repo._
+
+**License files found**
+- `LICENSE`
+
+### 🎬 Photos, videos, and animation
+
+**Generated animation**
+- `assets/readme-polish-banner.svg` — GitHub-safe animated SVG banner, with `prefers-reduced-motion` support.
+
+**Real project photos / videos already in the repo** (0 found)
+- _None found in this repo._
+
+**Rule:** real attached photos/videos are referenced only when present; repos without source media keep a “add real screenshot/recording” note instead of fabricated media.
+
+### 🚀 Review flow
+
+1. Start with this repo's original **README.md** and `docs/`.
+2. Inspect the actual source/manifests listed above.
+3. Use the repo's own documented install / build / test commands; nothing here invents commands.
+4. Check `git diff`, run tests, and review media paths before publishing.
+
+### ✅ Review checklist
+
+- [ ] README stays accurate after adding badges/media/animation
+- [ ] No fake screenshots, recordings, CI status, license, or install commands
+- [ ] Real photos/videos are committed in-repo and linked with working relative paths
+- [ ] Animated SVG is valid XML and respects `prefers-reduced-motion`
+- [ ] `git diff --check` is clean
+<!-- readme-detail:end -->
