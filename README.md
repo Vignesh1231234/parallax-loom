@@ -1,4 +1,25 @@
-﻿# Parallax Loom
+# Parallax Loom
+
+<!-- readme-polish:start -->
+<p align="center">
+  <img src="assets/readme-polish-banner.svg" alt="Animated parallax-loom project banner" width="100%">
+</p>
+<p align="center">
+  <a href="https://github.com/Vignesh1231234/parallax-loom"><img alt="GitHub repo" src="https://img.shields.io/badge/GitHub-Vignesh1231234%2Fparallax--loom-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/parallax-loom"><img alt="Default branch" src="https://img.shields.io/badge/branch-main-2ea44f?style=for-the-badge&logo=git&logoColor=white"></a>
+  <a href="https://github.com/Vignesh1231234/parallax-loom"><img alt="Top language" src="https://img.shields.io/github/languages/top/Vignesh1231234/parallax-loom?style=for-the-badge"></a>
+  <a href="https://github.com/Vignesh1231234/parallax-loom/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Vignesh1231234/parallax-loom?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/parallax-loom/forks"><img alt="Forks" src="https://img.shields.io/github/forks/Vignesh1231234/parallax-loom?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/parallax-loom/issues"><img alt="Issues" src="https://img.shields.io/github/issues/Vignesh1231234/parallax-loom?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/parallax-loom/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Vignesh1231234/parallax-loom?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/parallax-loom/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Vignesh1231234/parallax-loom?style=for-the-badge"></a>
+</p>
+
+## 🎬 Project showcase
+
+_No project photos/videos found in this repo yet. Add real screenshots or a short recording here when available._
+
+<!-- readme-polish:end -->
 
 A local-first autonomous decision lab. Give it a decision and observations. Loom writes two independent proposals, puts both through a cross-examination, and produces a decision brief. Fork the same case with a different assumption and inspect the two briefs side by side in a line diff.
 
